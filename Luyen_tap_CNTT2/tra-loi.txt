@@ -1,0 +1,24 @@
+Họ tên Tô Mạnh Hào
+Mã sinh viên B26DTCN130
+Lớp CNTT1
+Mã đề A
+
+Câu 1:
+- Vì link dẫn tới css sai
+- <link rel="stylesheet" href="css/style.css">
+- Nếu chỉ sửa màu trong Elements rồi tải lại, màu
+  không còn.
+-  Muốn lưu lâu dài, em sửa trực tiếp trong file gốc html của trang đó.
+
+Câu 2
+- URL ban đầu: http://127.0.0.1:3000/tim?buoi=sang
+- Sửa : for="q"
+- URL sau khi sửa: http://127.0.0.1:3000/tim?q=anh+pho&buoi=sang
+- Check box không hiển thị vì chưa được tích chọn
+
+Câu 3
+- Chữ A: Màu teal.
+- Chữ B: Màu purple.
+- A có màu (teal) vì được chỉ định trực tiếp bằng: .note thông qua thẻ p
+- B có màu (purple) vì thẻ được chỉ định trực tiếp thẻ: p
+- p.note {color: navy; }
