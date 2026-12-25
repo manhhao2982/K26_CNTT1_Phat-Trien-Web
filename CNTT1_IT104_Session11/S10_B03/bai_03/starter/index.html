@@ -21,6 +21,7 @@
         </ul>
       </nav>
       <div class="shop-tools">
+        <!-- Tìm kiếm sử dụng GET vì dữ liệu tìm kiếm được gửi qua URL, giúp dễ chia sẻ và lưu lại kết quả tìm kiếm. POST thường dùng để gửi dữ liệu cần xử lý hoặc thay đổi dữ liệu trên máy chủ. -->
         <form action="/tim-kiem" method="get" class="search-form">
           <label for="tim-kiem">Tìm</label>
           <input type="text" name="tu_khoa" id="tim-kiem" required placeholder="Ô gấp, áo mưa">
